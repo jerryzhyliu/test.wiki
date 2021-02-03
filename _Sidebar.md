@@ -6,7 +6,7 @@
 
   :page_facing_up: [Internal](./Internal)
 
-  :page_facing_up: [Agile to IBM Agile Translation Matrix](./"Agile to IBM Agile Translation Matrix")
+  :page_facing_up: ["Agile to IBM Agile Translation Matrix"](./"Agile to IBM Agile Translation Matrix")
 
   :page_facing_up: [How to fix up expiring LDAP auth certs on ITOps nodes](./How to fix up expiring LDAP auth certs on ITOps nodes)
 
