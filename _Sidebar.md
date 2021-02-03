@@ -8,7 +8,7 @@
 
   :page_facing_up: ["Agile to IBM Agile Translation Matrix"](./"Agile to IBM Agile Translation Matrix")
 
-  :page_facing_up: [How to fix up expiring LDAP auth certs on ITOps nodes](./How to fix up expiring LDAP auth certs on ITOps nodes)
+  :page_facing_up: [How_to_fix_up](./How_to_fix_up)
 
   :page_facing_up: [Key CAS EI Links and Communities](./Key CAS EI Links and Communities)
 
