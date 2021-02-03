@@ -4,7 +4,7 @@
 
  Internal
 
-  :page_facing_up: Internal
+  :page_facing_up: [Internal](./Internal)
 
   :page_facing_up: Agile to IBM Agile Translation Matrix
 
